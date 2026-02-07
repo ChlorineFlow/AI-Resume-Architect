@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Architect",
+  "description": "A professional, AI-powered resume builder with real-time preview, multi-step editing, and intelligent content generation using Gemini.",
+  "requestFramePermissions": []
+}
